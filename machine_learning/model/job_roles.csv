@@ -1,0 +1,16 @@
+role,skills
+Machine Learning Engineer,python machine learning deep learning pytorch tensorflow numpy pandas sklearn
+Data Analyst,excel sql powerbi tableau python pandas statistics
+Backend Developer,java spring boot rest api microservices sql git docker
+Full Stack Developer,react javascript node express mongodb sql html css git
+DevOps Engineer,linux aws docker kubernetes ci cd terraform monitoring
+Android Developer,java kotlin android studio firebase rest api git
+Cybersecurity Analyst,networking linux siem soc incident response vulnerabilities
+Cloud Engineer,aws azure gcp iam ec2 s3 networking linux terraform
+
+Financial Analyst,finance accounting excel financial modeling valuation budgeting forecasting powerbi tableau sql
+Investment Analyst,finance equity research valuation financial statements portfolio analysis excel python
+Risk Analyst,finance risk management credit risk market risk statistics sql python
+Business Analyst,finance business analysis requirements excel sql powerbi stakeholder management
+FinTech Analyst,finance fintech payments blockchain python sql api risk compliance
+Quantitative Analyst,finance statistics probability stochastic calculus python numpy pandas machine learning

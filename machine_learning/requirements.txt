@@ -1,0 +1,6 @@
+flask
+pickle-mixin
+scikit-learn
+pandas
+numpy
+sentence-transformers
